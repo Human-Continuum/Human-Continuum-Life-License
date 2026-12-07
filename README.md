@@ -30,7 +30,7 @@ Using HCLL in your project
 <licenses>
     <license>
         <name>Human Continuum Life License, Version 1.0</name>
-        <url>https://github.com/syamsathyan/human-continuum-life-license/blob/main/v1.0/LICENSE.md</url>
+        <url>https://github.com/Human-Continuum/human-continuum-life-license/blob/main/v1.0/LICENSE.md</url>
         <distribution>repo</distribution>
     </license>
 </licenses>
