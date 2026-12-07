@@ -44,5 +44,5 @@ Open items before 1.0 is final
 
 Projects using HCLL
 =====
-* [Humano](https://github.com/syamsathyan/humano)
+* [Humano](https://github.com/Human-Continuum/Humano)
 * Thoughts-Of-Things (`tot-commons`), planned for new releases.
