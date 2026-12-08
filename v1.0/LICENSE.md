@@ -7,9 +7,9 @@ PREAMBLE
 
 Technology should preserve, protect and nurture life. This license lets anyone
 use, study, modify and share the Software free of charge, on two conditions:
-the Software is not used to destroy or degrade life, and every product built
-with it carries this license forward so the same promise reaches everyone
-downstream.
+the Software is not used for human rights abuse, environmental destruction, or
+serious crime, and every product built with it carries this license forward so
+the same promise reaches everyone downstream.
 
 This license is a "source-available, ethical use" license. It restricts fields
 of use, so it is not an Open Source license under the Open Source Definition
@@ -40,16 +40,19 @@ third party, by copy, download, hosting, network access, or any other means.
 
 "Competent Finding" means a final or binding determination, or a formal
 designation currently in force, by one of the following:
-  (a) the United Nations Security Council, General Assembly or a UN treaty
-      body or Human Rights Council commission of inquiry;
-  (b) the International Court of Justice, the International Criminal Court, or
-      another international tribunal;
-  (c) a court or environmental regulator with jurisdiction over the conduct,
-      after a process that allowed the party to respond;
-  (d) a binding sanctions listing by the UN, the European Union, the United
-      States (OFAC), the United Kingdom, or comparable multilateral body for
-      reasons of armed aggression, human rights abuse, weapons proliferation,
-      or environmental crime.
+  (a) a court or tribunal with jurisdiction over the conduct, including
+      international courts, after a process that allowed the party to
+      respond;
+  (b) a regulator or enforcement authority with jurisdiction over the
+      conduct (for example an environmental, financial or law enforcement
+      authority), after a process that allowed the party to respond;
+  (c) a United Nations body, treaty body or commission of inquiry that has
+      made a formal finding about the conduct;
+  (d) a binding sanctions or designation listing by the UN, the European
+      Union, the United States (OFAC), the United Kingdom, or a comparable
+      multilateral body, for reasons of human rights abuse, human
+      trafficking, drug trafficking, serious organized crime, or
+      environmental crime.
 
 2. GRANT OF RIGHTS
 
@@ -96,33 +99,20 @@ Section 3, but Sections 4 and 5 always apply.
 You must not use the Software, Distribute it, or allow it to be used by others
 under Your control, to do, support, or materially enable any of the following:
 
-4.1 War and weapons.
-  (a) Designing, developing, testing, producing, targeting, guiding,
-      operating, or maintaining weapons or weapon systems, including
-      autonomous or AI-enabled weapons, whose purpose is to injure or kill
-      people or destroy infrastructure essential to civilian life.
-  (b) Nuclear, biological, chemical or radiological weapons, or their
-      delivery systems.
-  (c) Planning, conducting, financing, or supporting a war of aggression or
-      armed attack on a population, or military intelligence, targeting or
-      logistics for that purpose.
-  (d) Landmines, cluster munitions, and other indiscriminate weapons.
-  Defensive medical, humanitarian, rescue, de-mining, and civil protection
-  uses are not prohibited.
-
-4.2 Oppression and human rights abuse.
-  (a) Genocide, crimes against humanity, war crimes, torture, slavery, human
-      trafficking, forced labor, or extrajudicial killing.
-  (b) Mass surveillance, unlawful tracking or profiling of people, or
-      targeting of individuals for their ethnicity, religion, gender, sexual
-      orientation, political opinion, or because they are journalists, human
-      rights defenders, or dissidents.
-  (c) Suppression of lawful protest, free expression, free press, or free
+4.1 Human rights abuse.
+  (a) Genocide, crimes against humanity, war crimes, torture, slavery, or
+      extrajudicial killing.
+  (b) Human trafficking, forced labor, or child labor.
+  (c) Unlawful mass surveillance, or tracking or profiling of people in order
+      to persecute them, including targeting people for their ethnicity,
+      religion, gender, sexual orientation, political opinion, or because
+      they are journalists, human rights defenders, or dissidents.
+  (d) Suppression of lawful protest, free expression, free press, or free
       elections, including disinformation campaigns aimed at those ends.
-  (d) Social scoring or automated decisions that deny people basic rights,
+  (e) Social scoring or automated decisions that deny people basic rights,
       services, or due process without meaningful human review and appeal.
 
-4.3 Environmental destruction.
+4.2 Environmental destruction and pollution.
   (a) Manufacturing, handling, or releasing toxic chemicals, hazardous waste,
       or pollutants in breach of law or in a way that foreseeably poisons
       water, oceans, air, soil, or ecosystems.
@@ -133,44 +123,44 @@ under Your control, to do, support, or materially enable any of the following:
       notified, cause serious ongoing pollution or ecological damage, unless
       You are using the Software to stop, clean up, or remediate that harm.
 
-4.4 Direct harm to people.
-  (a) Any use intended to cause, or that You know is likely to cause, death,
-      serious injury, or serious damage to health.
-  (b) Exploitation or abuse of children, including sexual exploitation.
-  (c) Large-scale fraud, coercion, or manipulation that targets vulnerable
+4.3 Exploitation of people.
+  (a) Sexual exploitation or abuse of children or of any person.
+  (b) Large-scale fraud, coercion, or manipulation that targets vulnerable
       people.
+
+4.4 Banned and serious criminal activity.
+  (a) Manufacturing, trafficking, or distributing illegal drugs, other than
+      lawful medical, scientific, or licensed uses.
+  (b) Money laundering, or other serious organized crime, that supports any
+      activity listed in this Section 4.
+  (c) Any other activity that is a serious crime in the jurisdiction where it
+      is carried out and that causes death, serious injury, or serious harm
+      to people or the environment.
 
 5. EXCLUDED PARTIES
 
 The license in Section 2 is not granted to, and You must not knowingly
 Distribute the Software to, provide it as a service to, or use it on behalf of:
 
-5.1 Any government, military, intelligence or security agency, state-owned or
-    state-controlled enterprise, or other body that is subject to a
-    Competent Finding of: aggression or war crimes, genocide or crimes against
-    humanity, systematic or widespread human rights violations, or
-    proliferation of weapons of mass destruction. The exclusion applies to the
-    body itself and to entities it owns or controls. It applies only while the
-    Competent Finding or designation is in force.
-
-5.2 Any person or entity that makes or sells weapons or weapon systems as a
-    material part of its business (more than 10 percent of annual revenue),
-    other than for purposes listed as not prohibited in Section 4.1.
-
-5.3 Any person or entity that is subject to a Competent Finding of causing
-    serious or repeated pollution of water, oceans, air or land, or that
-    manufactures toxic chemicals in breach of binding law, until the finding
-    is lifted or the entity has completed the remediation required by the
-    competent authority.
-
-5.4 Any person or entity that acts on behalf of, is controlled by, or is
+5.1 Any person or entity that is subject to a Competent Finding of conduct
+    described in Section 4.1 (human rights abuse), Section 4.3 (exploitation
+    of people), or Section 4.4 (banned and serious criminal activity).
+5.2 Any person or entity that is subject to a Competent Finding of causing
+    serious or repeated pollution of water, oceans, air or land, or of
+    manufacturing toxic chemicals in breach of binding law (Section 4.2).
+5.3 Any person or entity that acts on behalf of, is controlled by, or is
     knowingly used as a front for an Excluded Party.
+
+An exclusion applies only while the Competent Finding or designation is in
+force, and only to the party it concerns and the entities it controls. It
+ends when the finding is lifted, or when the party has completed the
+remediation required by the competent authority.
 
 Ordinary people are not Excluded Parties because of where they live or what
 passport they hold. This license does not target citizens, residents, civil
 society, journalists, researchers, doctors, or independent businesses in any
-country, including those living under oppressive governments. Exclusion
-depends on a Competent Finding about the specific party, not on nationality.
+country. Exclusion depends on a Competent Finding about the specific party,
+not on nationality or location.
 
 6. DETERMINATION AND GOOD-FAITH COMPLIANCE
 
@@ -254,7 +244,8 @@ Add this notice to the top of each source file or to the project README:
   Copyright (c) <year> <name>
   Licensed under the Human Continuum Life License, Version 1.0 (the "License").
   You may not use this file except in compliance with the License. A copy of
-  the License is in the LICENSE file of this project. Use for war, oppression,
-  environmental destruction, or by Excluded Parties is prohibited.
+  the License is in the LICENSE file of this project. Use for human rights abuse,
+  environmental destruction, pollution, or serious crime, or by Excluded
+  Parties, is prohibited.
 
 END OF HUMAN CONTINUUM LIFE LICENSE, VERSION 1.0

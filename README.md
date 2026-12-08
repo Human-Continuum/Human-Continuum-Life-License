@@ -4,8 +4,8 @@ Human Continuum Life License (HCLL)
 
 HCLL lets anyone use, modify and share software for free, including commercially. In return:
 
-* The software must not be used for war and weapons, human rights abuse, or environmental destruction.
-* It must not be provided to parties with a formal finding against them for those acts (governments, weapons makers, polluters).
+* The software must not be used for human rights abuse (including human trafficking), environmental destruction and pollution, or serious banned criminal activity such as drug trafficking.
+* It must not be provided to any person or organization with a formal court, regulator, UN or sanctions finding against them for those acts.
 * Every product built with it carries the same license forward.
 
 Each version refines and improves the terms. A new version never removes a prohibition from an earlier one.
